@@ -1,0 +1,5 @@
+run	experiment	sample	title	sample_title	organism	spots	bases	size_bytes	strategy	layout	instrument
+SRR26182326	SRX21894316	SRS18981608	Whole genome sequencing of PGP1 iPSCs with DDX4-tdTomato and SYCP3-mGreenLantern knockin reporters		Homo sapiens	112882236	33864670800	10957821811	WGS	PAIRED	Illumina NovaSeq 6000
+SRR26182327	SRX21894315	SRS18981604	Whole genome sequencing of PGP1 iPSCs with DDX4-tdTomato and REC8-mGreenLantern knockin reporters		Homo sapiens	123221381	36966414300	11921821707	WGS	PAIRED	Illumina NovaSeq 6000
+SRR26182328	SRX21894314	SRS18981607	Whole genome sequencing of PGP1 iPSCs with DDX4-tdTomato knockin reporter		Homo sapiens	101004738	30301421400	10384471557	WGS	PAIRED	Illumina NovaSeq 6000
+SRR26182329	SRX21894313	SRS18981605	Whole genome sequencing of PGP1 iPSCs, contaminated with Mycoplasma		Homo sapiens	108370398	32511119400	10585918102	WGS	PAIRED	Illumina NovaSeq 6000
